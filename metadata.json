@@ -1,0 +1,6 @@
+{
+  "name": "HeartSync AI",
+  "description": "A space to feel heard. A calm, privacy-conscious student wellbeing companion for college students in India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

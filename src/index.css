@@ -1,0 +1,158 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Outfit", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-canvas: #F8F7FC;
+  --color-warm-cream: #FAF7F2;
+  --color-powder-blue: #DDEBF5;
+  --color-soft-peach: #F9E5DA;
+  --color-blush-pink: #F3E6EF;
+  --color-lavender-mist: #EAE8F7;
+  --color-sage-accent: #9CC5A8;
+  --color-blue-accent: #8DB8D8;
+  --color-peach-accent: #EFB99A;
+  --color-lavender-accent: #B9B3E6;
+  --color-ink: #1F2430;
+  --color-ink-muted: #555B6E;
+  --color-brand-primary: #4A437A;
+}
+
+@layer base {
+  html,
+  body {
+    font-family: var(--font-sans);
+    background-color: #F8F7FC;
+    color: #1F2430;
+    overflow-x: clip;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  h1, h2, .font-display {
+    font-family: var(--font-display);
+    letter-spacing: -0.015em;
+    text-wrap: balance;
+  }
+
+  button,
+  a,
+  input,
+  select,
+  textarea {
+    touch-action: manipulation;
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible,
+  [tabindex]:focus-visible {
+    outline: 2px solid #4A437A;
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.card-elevated {
+  box-shadow: 0 8px 28px rgba(74, 67, 122, 0.055), 0 1px 3px rgba(31, 36, 48, 0.03);
+}
+
+.card-interactive {
+  transition: transform 180ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 180ms cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 180ms ease,
+    background-color 180ms ease;
+}
+
+@media (hover: hover) {
+  .card-interactive:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 32px rgba(74, 67, 122, 0.09), 0 2px 6px rgba(31, 36, 48, 0.04);
+  }
+}
+
+/* Cross-Browser Accessible Range Sliders */
+input[type="range"].heartsync-range {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 8px;
+  border-radius: 9999px;
+}
+
+input[type="range"].heartsync-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 22px;
+  height: 22px;
+  border-radius: 9999px;
+  background: #4A437A;
+  border: 2.5px solid #FFFFFF;
+  box-shadow: 0 1px 4px rgba(31, 36, 48, 0.25);
+  cursor: pointer;
+}
+
+input[type="range"].heartsync-range::-moz-range-thumb {
+  width: 22px;
+  height: 22px;
+  border-radius: 9999px;
+  background: #4A437A;
+  border: 2.5px solid #FFFFFF;
+  box-shadow: 0 1px 4px rgba(31, 36, 48, 0.25);
+  cursor: pointer;
+}
+
+/* Smooth 3D Memory Card Flip */
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+.flip-card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  transition: transform 360ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.flip-card-flipped {
+  transform: rotateY(180deg);
+}
+
+.flip-card-face {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  transform: rotateY(0deg);
+}
+
+.flip-card-front {
+  transform: rotateY(180deg);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  .card-interactive:hover {
+    transform: none;
+  }
+}
+
+.reduced-motion *, .reduced-motion *::before, .reduced-motion *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+}
+
+.reduced-motion .card-interactive:hover {
+  transform: none;
+}
