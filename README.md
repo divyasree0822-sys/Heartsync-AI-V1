@@ -270,18 +270,65 @@ V2 will also undergo real-user testing, feedback analysis, and further refinemen
 
 ---
 
-## 🛠️ Technology and Tools
+🛠️ Technology and Tools
 
-The project uses AI-assisted development and design tools.
+HeartSync AI uses AI-assisted development, interface design, frontend and backend technologies, and cloud-based database services.
 
-| Technology / Tool | Purpose |
-|---|---|
-| Google AI Studio | MVP development and AI integration. |
-| Gemini API | AI-powered conversational capabilities. |
-| Google Stitch | UI/UX design and interface exploration. |
-| GitHub | Source-code management and project documentation. |
+Frontend Tools
 
-Additional backend and database technologies may be incorporated as the project architecture evolves.
+Technology / Tool
+
+Purpose
+
+Google AI Studio
+
+Primary environment for frontend development and MVP building.
+
+Google Stitch
+
+UI/UX design and interface exploration.
+
+Cursor
+
+Secondary development environment and coding assistance.
+
+Backend Tools
+
+Technology / Tool
+
+Purpose
+
+Node.js
+
+Backend development and server-side functionality.
+
+Gemini API
+
+AI-powered chatbot and conversational capabilities.
+
+Database
+
+Technology
+
+Purpose
+
+Firebase
+
+Database and backend data management for the application.
+
+Development and Version Control
+
+Technology / Tool
+
+Purpose
+
+Git
+
+Version control.
+
+GitHub
+
+Source-code management, repository hosting, and project collaboration.
 
 ---
 
