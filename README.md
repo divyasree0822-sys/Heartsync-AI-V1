@@ -295,6 +295,12 @@ HeartSync AI uses AI-assisted development tools, frontend and backend technologi
 |---|---|
 | Firebase | Database services and application data management. |
 
+### Deployment and Hosting
+
+| Technology / Platform | Purpose |
+|---|---|
+| Google AI Studio | Deployment and hosting of the HeartSync AI MVP. |
+
 ### Development and Version Control
 
 | Technology / Tool | Purpose |
