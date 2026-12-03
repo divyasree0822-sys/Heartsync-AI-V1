@@ -270,65 +270,37 @@ V2 will also undergo real-user testing, feedback analysis, and further refinemen
 
 ---
 
-🛠️ Technology and Tools
+## 🛠️ Technology and Tools
 
-HeartSync AI uses AI-assisted development, interface design, frontend and backend technologies, and cloud-based database services.
+HeartSync AI uses AI-assisted development tools, frontend and backend technologies, and cloud-based database services to build and support its student wellbeing experience.
 
-Frontend Tools
+### Frontend Tools
 
-Technology / Tool
+| Technology / Tool | Purpose |
+|---|---|
+| Google AI Studio | Primary environment for frontend development and MVP building. |
+| Google Stitch | UI/UX design, wireframing, and interface exploration. |
+| Cursor | Secondary development environment and AI-assisted coding. |
 
-Purpose
+### Backend Tools
 
-Google AI Studio
+| Technology / Tool | Purpose |
+|---|---|
+| Node.js | Backend development and server-side functionality. |
+| Gemini API | AI-powered chatbot, context-aware conversations, and multilingual response generation. |
 
-Primary environment for frontend development and MVP building.
+### Database
 
-Google Stitch
+| Technology | Purpose |
+|---|---|
+| Firebase | Database services and application data management. |
 
-UI/UX design and interface exploration.
+### Development and Version Control
 
-Cursor
-
-Secondary development environment and coding assistance.
-
-Backend Tools
-
-Technology / Tool
-
-Purpose
-
-Node.js
-
-Backend development and server-side functionality.
-
-Gemini API
-
-AI-powered chatbot and conversational capabilities.
-
-Database
-
-Technology
-
-Purpose
-
-Firebase
-
-Database and backend data management for the application.
-
-Development and Version Control
-
-Technology / Tool
-
-Purpose
-
-Git
-
-Version control.
-
-GitHub
-
-Source-code management, repository hosting, and project collaboration.
+| Technology / Tool | Purpose |
+|---|---|
+| Git | Version control and source-code management. |
+| GitHub | Repository hosting, source-code management, and project collaboration. |
 
 ---
 
