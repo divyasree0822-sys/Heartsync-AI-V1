@@ -462,19 +462,13 @@ npm run dev
 
 ---
 
-## 📸 Screenshots and Demo
 
-Visual demonstrations of HeartSync AI can be added here.
 
-### Application Preview
+### Application Preview 2D PROTOTYPE
 
-<!-- Add your application screenshots here -->
+https://stitch.google.com/preview/15322317557751932075?node-id=31a40e9f28524fdf804659d6d16961c6&raw=1
 
-### MVP Demonstration
-
-<!-- Add your demonstration video or public link here -->
-
-**Live Application:** [Add link if publicly deployed]
+### MVP Demonstration **Live Application:** https://heartsync-ai-v1.ai.studio
 
 ---
 
